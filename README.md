@@ -1,4 +1,4 @@
-# The_Hunt_For_Red_October
+# The Hunt For Red October
 
 CSE-1211 Lab Project (Fall 2022)
 ---
